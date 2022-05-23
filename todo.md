@@ -1,5 +1,4 @@
 # TODO
-+ file input
 + 选择字段
 + postgresql
 + 无主键时的“不可修改、删除”提示
