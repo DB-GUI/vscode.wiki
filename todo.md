@@ -1,6 +1,7 @@
 # TODO
 + **选择字段**
-+ **postgresql**
++ 树莓派 + [docker](https://docs.docker.com/engine/install/debian/) + [花生壳](https://hsk.oray.com/download) 搭建测试数据库
++ postgresql
 + ....................
 + **多种数据类型**
 + upsert 页，全参数
