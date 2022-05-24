@@ -1,6 +1,6 @@
 # TODO
 + **选择字段**
-+ 树莓派 + [docker](https://docs.docker.com/engine/install/debian/) + [花生壳](https://hsk.oray.com/download) 搭建测试数据库
++ 树莓派 + [docker](https://docs.docker.com/engine/install/debian/) + [花生壳](https://service.oray.com/question/11639.html) 搭建测试数据库
 + postgresql
 + ....................
 + **多种数据类型**
