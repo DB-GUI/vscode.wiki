@@ -2,6 +2,7 @@
 + **选择字段**
 + 树莓派 + [docker](https://docs.docker.com/engine/install/debian/) + [花生壳](https://service.oray.com/question/11639.html) 搭建测试数据库
 + 老版本 vscode
++ 【关于】部分
 + ....................
 + 高级连接（h5 <detail>）
 + **多种数据类型**
