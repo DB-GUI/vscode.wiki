@@ -4,6 +4,7 @@
 + 老版本 vscode
 + 【关于】部分
 + ....................
++ dom.js 去除 className，并发布
 + 高级连接（h5 <detail>）
 + **多种数据类型**
 + postgresql
