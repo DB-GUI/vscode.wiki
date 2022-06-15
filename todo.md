@@ -1,11 +1,8 @@
 # TODO
-+ 老版本 vscode
-+ 【关于】部分
-+ ....................
-+ dom.js 去除 className，并发布
++ terminal
++ file-input
 + 高级连接（h5 <detail>）
 + **多种数据类型**
-+ postgresql
 + upsert 页，全参数
 + upsert 页，增加“测试连接”
 + 把各功能（request、持久化、恢复状态等）分离出去
