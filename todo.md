@@ -8,6 +8,8 @@
 + 表、库的管理
 
 #### 下阶段
++ 【treeview】动态节点
++ 【treeview】用户指定 database 时，不再显示其他 database 节点
 + 统一 input 样式（保持和外边一致）
 + 把各功能（request、持久化、恢复状态等）分离出去
 + saveState 似乎应该防抖
