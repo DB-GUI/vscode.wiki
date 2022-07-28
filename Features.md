@@ -1,8 +1,9 @@
 # 皮皮仔
-一款 vscode 插件，让你使用图形界面操作数据库。  
 [![release](https://img.shields.io/github/release/ppz-pro/ppz.vscode)](https://github.com/ppz-pro/ppz.vscode/releases)
 [![installs](https://img.shields.io/visual-studio-marketplace/i/ppz.ppz)](https://marketplace.visualstudio.com/items?itemName=ppz.ppz)
 [![license](https://img.shields.io/github/license/ppz-pro/ppz.vscode)](https://github.com/ppz-pro/ppz.vscode/blob/main/LICENSE)
+
+一款 vscode 插件，让你使用图形界面操作数据库。  
 
 [github 仓库](https://github.com/ppz-pro/ppz.vscode) | [微软商店](https://marketplace.visualstudio.com/items?itemName=ppz.ppz) | [国内仓库](https://gitee.com/ppz-pro/ppz.vscode)
 
