@@ -1,11 +1,13 @@
-#### 当前项目计划
+#### doing
++ 发布 0.5.0
++ 新建连接时的 database 字段发挥作用
+
+#### todo
 + oracle
 + 表、库的管理
 + 分开“新增”和“编辑”连接
 + 导出\导入配置
 + 常见问题与解答
-+ 【treeview】动态节点
-+ 【treeview】用户指定 database 时，不再显示其他 database 节点
 + 统一 input 样式（保持和外边一致）
 + 把各功能（request、持久化、恢复状态等）分离出去
 + saveState 似乎应该防抖
