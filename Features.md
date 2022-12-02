@@ -10,8 +10,6 @@
 ## 支持多种数据库
 ![connection](https://files20220620.oss-cn-shanghai.aliyuncs.com/ppz/ppz.vscode/features/connection.png)
 
-> 将于近期支持 OracleDB
-
 ## 数据增删改查
 ![data mng](https://files20220620.oss-cn-shanghai.aliyuncs.com/ppz/ppz.vscode/features/data-mng.png)
 
